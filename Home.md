@@ -1,1 +1,1 @@
-**Welcome to the django-test wiki!**
+**Welcome to the Django-CRM-API wiki!**
