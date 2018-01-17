@@ -110,3 +110,5 @@ In this page, you will find the documentation on how data has been structured an
 <p>Total Amount = Amount - Discount<p>
 <p>VAT = 13% of Total Amount<p>
 <p>Total Invoicing Amount = Total Amount + 13% of Total Amount<p>
+
+## Model: ClientDetail
